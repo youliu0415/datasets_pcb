@@ -1,0 +1,6 @@
+train: E:\pycharm_project\database\datasets_pcb/train/images
+val: E:\pycharm_project\database\datasets_pcb/val/images
+
+nc: 6
+names: ['missing_hole', 'mouse_bite', 'open_circuit', 'short', 'spurious_copper', 'spur']
+
